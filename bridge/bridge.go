@@ -30,7 +30,7 @@ var Env = &EnvResult{
 	WebviewPath:  "",
 	AppId:        "SingBoxGUI",
 	AppName:      "",
-	AppVersion:   "v1.29.0",
+	AppVersion:   "v1.27.2",
 	BasePath:     "",
 	DataDir:      "",
 	OS:           sysruntime.GOOS,
